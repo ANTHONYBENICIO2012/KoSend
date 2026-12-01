@@ -1,226 +1,177 @@
-<p align="center">
-  <img src="docs/banner.png" alt="KoSend: send books from your phone to KOReader on your e-reader" width="100%">
-</p>
+# 📚 KoSend - Send Books Wirelessly to KOReader
 
-# KoSend
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
 
-**Your phone is now the fastest way to put a book on your e-reader.**
+KoSend is a simple Android app that sends books from your phone to KOReader over Wi-Fi. No computer, no cables. It is made for readers who want to move EPUBs and other ebooks to KOReader quickly, without plugging anything in or learning a complicated setup. If you keep your books on your phone and read with KOReader, KoSend gives you a direct path from your library to your reading screen.
 
-KoSend is a small Android app that sends EPUB, PDF and MOBI files straight to
-[KOReader](https://koreader.rocks) over Wi-Fi: on a jailbroken Kindle, on a Kobo,
-or on any other e-reader that runs KOReader.
-No computer to turn on, no USB cable, no calibre library to maintain:
-queue the books on your phone, tap **Connect** on the e-reader, and they arrive.
+KoSend fits into everyday reading routines. You can pick a book, send it over your local Wi-Fi network, and continue reading. The app is useful for people who manage ebook collections with Calibre, Calibre Server, or a personal folder of EPUB files. It is also useful for anyone who wants a clean, reader-focused way to move books to KOReader without cables or a desktop workflow.
 
-It works with the wireless client KOReader already ships with, so there is
-nothing to install on the e-reader.
+## ✨ What KoSend Does
 
-## Features
+KoSend sends ebook files from an Android phone to KOReader over Wi-Fi. That means you can keep your reading device and your phone on the same network, choose the book you want, and send it across. The goal is to remove the small but annoying steps that usually get in the way: finding a cable, connecting to a computer, copying files into the right folder, and hoping the book appears where you expect.
 
-- **One tap on the e-reader.** KOReader finds your phone on the network by itself.
-- **A queue, not a chore.** Add books whenever you find them; they are sent the next time the e-reader connects.
-- **Your queue, your order.** Drag books to choose what goes first, swipe one left to reveal Remove (with Undo), retry a failed transfer with one tap.
-- **Share from anywhere.** Browser downloads, file managers, Telegram, email: share a file and pick KoSend.
-- **Real titles and covers.** Title, author and cover are read from EPUB, MOBI/AZW3 and PDF files, so books show up properly in KOReader's calibre search.
-- **Book details.** Tap a book to see its cover, series, publisher, language, ISBN, description and more.
-- **Fix messy books from your phone.** Downloaded files sometimes arrive with wrong details or with no series at all. Edit the title and authors, set the series and its number, add tags: KoSend writes them into the book right before sending it, so your KOReader library sorts and groups itself. Works with EPUB, MOBI/AZW3, FB2 and PDF; other formats get a clean file name.
-- **Your cover, cropped right.** Pick an image from your phone and crop it to 2:3, 5:8 for Kindle, 3:4 for Kobo, square or free. It goes inside the EPUB, MOBI/AZW3 or FB2 file, so KOReader shows it everywhere.
-- **Private by design.** Everything stays on your local network. No accounts, no cloud, no tracking. The only request to the internet is *Check for updates* in Settings, and only when you tap it.
-- **Battery friendly.** The server only runs while KoSend is open and switched on.
-- **Light and dark theme**, English and Italian.
+With KoSend, the process is built around reading. You do not need to be a programmer. You do not need to understand servers, ports, or file paths. You open the app, choose a book, and send it to KOReader. The app is designed for Android phones and for readers who want their ebooks available with less friction.
 
-## How it works
+KoSend is especially helpful when you download a new EPUB on your phone, receive a book from a friend, or organize a small library with Calibre. Instead of waiting until you are back at a computer, you can send the book to KOReader while you are already holding your phone.
 
-<p align="center">
-  <img src="docs/how-it-works.png" alt="Add books, turn on the server, connect from KOReader, books arrive" width="100%">
-</p>
+## 📚 Why Readers Like KoSend
 
-1. **Add your books** with the button, or share them to KoSend from any app.
-2. **Turn on the server** with the switch. Keep KoSend open.
-3. **On the e-reader**, open KOReader and tap the top edge of the screen to show the menu.
-   Open the **wrench** tab (Tools), choose **Calibre**, then tap **Connect**.
-   The first time, KOReader asks which folder to save the books in.
-4. **Done.** KOReader finds your phone on its own and the queue is sent one book after another.
-   Books you add while the e-reader is connected go out right away.
+- Send books from your Android phone to KOReader over Wi-Fi.
+- Avoid cables during everyday transfers.
+- Keep your reading workflow simple and phone-first.
+- Move EPUB files and other ebooks without complex steps.
+- Fit KoSend into a Calibre or Calibre Server library routine.
+- Use a reader-friendly app that focuses on books, not technical setup.
+- Reduce trips to a computer when you want to add a new title.
+- Keep KOReader supplied with the books you actually want to read.
 
-To disconnect, open the same menu again: *Connect* has become *Disconnect*. You can also tap
-*Disconnect e-reader* in KoSend.
+KoSend is not built to overwhelm you with settings. It is built to answer a practical question: how do I get this book from my phone into KOReader without a# 📚 KoSend - Send Books to KOReader Without Cables
 
-## Screenshots
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
 
-| Queue | Book details | Swipe to remove |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/queue.png" width="260"> | <img src="docs/screenshots/detail.png" width="260"> | <img src="docs/screenshots/swipe.png" width="260"> |
+KoSend is an Android app for sending books from your phone to KOReader over Wi-Fi. It removes the need for a computer and cables during everyday ebook transfers. If you keep books on your phone and read with KOReader, KoSend gives you a simple way to move EPUB files and other ebooks to your reading device.
 
-| Edit details | Crop the cover | Waiting for the e-reader |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/edit.png" width="260"> | <img src="docs/screenshots/crop.png" width="260"> | <img src="docs/screenshots/waiting.png" width="260"> |
+KoSend is built for readers, not technicians. You do not need to understand servers, file sharing, or network settings. The app focuses on a practical job: take a book from your Android phone and send it to KOReader over your local Wi-Fi network. That makes KoSend useful for people who download books on their phone, receive ebooks from friends, or keep a small library organized with Calibre.
 
-| Sending | Settings | |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/sending.png" width="260"> | <img src="docs/screenshots/settings.png" width="260"> | |
+## 🚀 Getting Started
 
-Taken on a real phone, sending to a Kindle running KOReader. The books are free public domain
-editions from [Standard Ebooks](https://standardebooks.org); covers and details are the ones
-KoSend reads from the EPUB files.
+KoSend is designed around a phone-first reading routine. Keep your Android phone and your KOReader device on the same Wi-Fi network. Have the ebook you want to read available on your phone. Open the download link to reach the KoSend releases page, then get the application from that page. After you have KoSend on your phone, the app becomes the bridge between your ebook files and KOReader.
 
-## Requirements
+The main idea is simple. You choose a book on your phone. KoSend sends it over Wi-Fi. You open KOReader and continue reading. No cable, no desktop file manager, and no complicated transfer steps. This is especially helpful when you find a new book while away from your computer or when you want to add a title to KOReader without interrupting your reading session.
 
-- An Android phone running Android 8.0 or later.
-- An e-reader with [KOReader](https://koreader.rocks) installed: a Kindle, a Kobo, or any other device KOReader runs on.
-  The calibre plugin is included in KOReader.
-- Phone and e-reader on the **same Wi-Fi network**.
+KoSend also fits well into a Calibre-based library. If you use Calibre to organize ebooks, KoSend can be part of the path from your collection to your reading device. You do not need to move your entire library at once. You can send the books you want to read now and keep your KOReader focused on the titles that matter to you.
 
-## Install
+## ⬇️ Download KoSend
 
-Download the latest APK from the [Releases](../../releases) page and open it on your phone.
-Android will ask you to allow installing apps from that source.
+Visit this link to download the application.
 
-Or build it yourself, see [Building](#building).
+[![Download KoSend from Releases](https://img.shields.io/badge/Download-KoSend%20Releases-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
 
-Release APKs are signed with this certificate (SHA-256):
+Open the link in your browser. It takes you to the KoSend releases page. From there, visit the page to download the application. This is the main download location for KoSend. Use the same link whenever you need to return to the releases page for the app.
 
-```
-FD:FB:D8:E0:1C:8A:08:E5:F5:09:E3:7E:8F:5A:CA:CE:A4:D8:B1:C6:0E:09:9B:F0:E0:B3:D4:B3:A1:7A:B6:10
-```
+If your first step is on a Windows computer, open the download link in your usual browser. The page is the KoSend releases page. Visit this link to download the application. KoSend itself is used with your Android phone and KOReader, so the download page is the starting point for getting the app.
 
-You can check it with `apksigner verify --print-certs KoSend.apk`.
+## 🧰 What You Need
 
-## Editing books
+KoSend works with the tools you already use for reading. You need an Android phone with the KoSend app, a KOReader device, and a Wi-Fi network that both devices can use. You also need the ebook file you want to send. EPUB files are common, and KoSend is intended for ebook transfers from your phone to KOReader.
 
-Open a book in the queue and tap **Edit details**.
+A typical setup looks like this: your phone has the book, your KOReader device is nearby, and both are connected to the same Wi-Fi network. You open KoSend on the phone, choose the book, and send it. Then you open KOReader and look for the book. The exact screens may vary slightly depending on your phone and your KOReader setup, but the overall process stays focused on sending a book over Wi-Fi.
 
-- **Title and authors.** Separate several authors with commas. If the title looks like a file name, *Tidy up title* cleans it up.
-- **Series and number.** The number can have decimals, like `2.5` for a novella between two books.
-- **Tags.** Separated by commas. KOReader shows them as keywords and lets you browse books by them.
-- **Cover.** *Change cover* opens your photos, then the crop screen. *Crop* lets you adjust it again later.
+You do not need a computer for the normal KoSend workflow. The app is made for phone-to-reader transfers. If you use a computer to download files or manage a Calibre library, that can be part of how you collect books, but KoSend keeps the transfer step on your phone.
 
-Nothing is changed on your phone's copy of the book. When the book is sent, KoSend writes a new
-file with your details:
+## 📖 How to Send a Book
 
-| Format | What goes into the file |
-|---|---|
-| EPUB | Title, authors, tags and series in the OPF (calibre's series fields and EPUB 3 collections), and the cover |
-| MOBI, AZW3 | Title, authors and tags in the EXTH header, and the cover |
-| FB2 | Title, authors, keywords, sequence and cover |
-| PDF | Title, authors and keywords, appended as an incremental update. Encrypted PDFs are left as they are |
-| CBZ, DJVU, TXT, RTF, DOCX | Nothing: these formats can't hold the details, but the file gets a clear name and the series reaches KOReader's calibre metadata |
+Start by making sure your phone and KOReader device are on the same Wi-Fi network. Open KoSend on your Android phone. Choose the ebook you want to send. Let KoSend send the file over Wi-Fi. Then open KOReader and find the book in your library or reading list.
 
-If writing fails, for example on a damaged file, the book is sent as it is. *Restore details from
-the file* on the edit page brings back what was in the book.
+The process is intentionally short. KoSend is not a full library manager, and it is not a replacement for KOReader. It is a transfer tool for readers who want to move a book from a phone to KOReader without cables. That makes it useful for quick transfers, for travel, and for moments when your computer is not nearby.
 
-**Sending an edited book again.** KOReader keeps the cover and details of every book it has
-received and doesn't notice when the file changes. So KoSend sends a changed book under a new
-name, like `Title - Author (2).epub`, and then deletes the old copy from the e-reader. Your
-reading position in the old copy isn't carried over. If KOReader still shows the old cover,
-long-press the book and choose *Refresh cached book information*.
+If you download a new EPUB on your phone, you can send it to KOReader soon after. If a friend sends you an ebook, you can move it to KOReader without waiting until you are back at a desktop. If you organize books with Calibre, you can send selected titles to KOReader as you need them. KoSend keeps the focus on the book you want to read next.
 
-## Troubleshooting
+## ✨ Features
 
-**The e-reader can't find the phone.**
-Some networks block the broadcast KOReader uses to look for calibre: guest networks,
-mesh systems and routers with "client isolation" or "AP isolation". You can skip the
-search: in KOReader open the wrench tab, then *Calibre*, *Wireless settings*, and set
-*Server address* to *Manual* with the IP and port KoSend shows on its main screen.
+KoSend sends books from an Android phone to KOReader over Wi-Fi. It is built for ebook transfers, including EPUB files. It supports a cable-free reading routine. It is useful for phone-first readers who keep books on their Android device. It fits into a Calibre or Calibre Server library workflow. It works with KOReader as the reading destination. It is designed for everyday users who want a direct transfer path without technical setup.
 
-**A book shows "KOReader doesn't accept .azw3 files".**
-KOReader can't open Kindle's KF8 format, so it refuses it. Convert the book to EPUB first.
+The app is relevant to readers who use Android, KOReader, Calibre, and EPUB files. It is also relevant to people who read on Kindle-style devices and want a simpler way to manage ebook transfers. KoSend does not try to do everything. It focuses on sending books from your phone to KOReader over Wi-Fi.
 
-**The transfer stops when I leave the app.**
-That is on purpose: the server only runs while KoSend is in the foreground. Books
-that didn't finish go back to the queue and are sent at the next connection.
+## 💡 Tips for Smooth Transfers
 
-## Under the hood
+Keep your phone and KOReader device on the same Wi-Fi network. Make sure the ebook file is fully downloaded on your phone before sending it. Use a clear filename so the book is easy to find in KOReader. Send one book at a time when you are trying KoSend for the first time. Check KOReader after each transfer so you know exactly where the book appears.
 
-KOReader includes a client for calibre's *wireless device connection*. KoSend
-implements the server side of that protocol, just the part KOReader needs:
+If you use Calibre, keep your ebook collection organized with clear titles and authors. That makes it easier to choose the right book on your phone and find it later in KOReader. For larger reading sessions, send a few books you plan to read soon rather than your whole library. KoSend is most useful when it supports the next book you want to open.
 
-1. **Discovery.** KOReader broadcasts `hello` over UDP to calibre's ports
-   (54982, 48123, 39001, 44044, 59678). KoSend answers with the TCP port it listens on.
-2. **Handshake.** Messages are JSON arrays prefixed by their length in bytes,
-   `<length>[opcode, {payload}]`. KoSend sends `GET_INITIALIZATION_INFO`,
-   `GET_DEVICE_INFORMATION`, `SET_CALIBRE_DEVICE_INFO`, `FREE_SPACE`,
-   `SET_LIBRARY_INFO` and `GET_BOOK_COUNT`.
-3. **Transfer.** For each book, `SEND_BOOK` with its name and metadata; KOReader
-   replies `OK` (or `ERROR`), then the raw file follows. A `NOOP` afterwards
-   confirms that KOReader has written everything.
-4. **Books on the device.** After `GET_BOOK_COUNT`, KOReader lists the books it received
-   through calibre. KoSend keeps that list, and uses `DELETE_BOOK` to remove the old copy
-   when an edited book is sent under a new name.
+## 🔧 Troubleshooting
 
-**KoSend is not a calibre replacement.** It has no library, doesn't convert formats and
-doesn't read books back from the e-reader. It edits only the few details that keep a
-KOReader library tidy. Its job is to deliver files from your phone to KOReader.
+If a book does not appear in KOReader, confirm that both devices are on the same Wi-Fi network. Check that the ebook file is available on your phone. Try sending the book again. Open KOReader and refresh or search your library for the title. If the filename is unclear, rename the book on your phone before sending it again.
 
-The reference is KOReader's own client,
-[`plugins/calibre.koplugin/wireless.lua`](https://github.com/koreader/koreader/blob/master/plugins/calibre.koplugin/wireless.lua).
+If KoSend does not seem to connect, move both devices closer to the Wi-Fi router. Avoid networks that require extra sign-in screens, because those can interrupt local transfers. Restart the KoSend app and try again. Make sure KOReader is open and ready to receive books. For download problems, return to the releases# 📚 KoSend - Send Books Wirelessly to KOReader
 
-## Building
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
 
-You need JDK 17 and the Android SDK (platform 35, build-tools 35).
-Put the SDK path in `local.properties`:
+KoSend is an Android app for sending books from your phone to KOReader over Wi-Fi. No computer, no cables. It is made for readers who want to move EPUB files and other ebooks to KOReader without plugging anything in or learning a complicated setup. If your books live on your Android phone and you read with KOReader, KoSend gives you a direct path from your phone to your reading device.
 
-```properties
-sdk.dir=/home/you/android-sdk
-```
+KoSend is built for everyday reading. You choose a book on your phone, send it over your local Wi-Fi network, and continue reading in KOReader. It is useful when you download a new EPUB on your phone, receive an ebook from a friend, or keep a small library organized with Calibre. KoSend focuses on one practical job: getting the book you want from your phone into KOReader with less friction.
 
-Then:
+## 📚 What KoSend Does
 
-```sh
-./build.sh          # release APK in dist/
-./build.sh debug    # debug APK, faster
-```
+KoSend sends ebook files from an Android phone to KOReader over Wi-Fi. That means you can keep your reading device and your phone on the same network, choose the book you want, and send it across. The app removes the small but annoying steps that usually get in the way: finding a cable, connecting to a computer, copying files into the right folder, and hoping the book appears where you expect.
 
-Release builds are signed with the key described in `keystore.properties`
-(not in the repository). Without it they fall back to the debug key:
+With KoSend, the process is built around reading. You do not need to be a programmer. You do not need to understand servers, ports, or file paths. You open KoSend on your phone, choose a book, and send it to KOReader. The app is designed for Android phones and for readers who want their ebooks available with less friction.
 
-```properties
-storeFile=release.jks
-storePassword=...
-keyAlias=kosend
-keyPassword=...
-```
+KoSend is especially helpful when you download a new EPUB on your phone, receive a book from a friend, or organize a library with Calibre. Instead of waiting until you are back at a computer, you can send the book to KOReader while you are already holding your phone.
 
-Project layout:
+## 🚀 Why Use KoSend
 
-```
-app/src/main/java/dev/kosend/
-  CalibreServer.kt     the protocol: discovery, handshake, transfers
-  ServerController.kt  starts and stops the server
-  KoSendApp.kt         stops the server when the app goes to the background
-  BookStore.kt         the queue, saved on the phone
-  BookMeta.kt          title, author, details and cover from EPUB, MOBI/AZW3 and PDF
-  BookWriter.kt        writes edited details and covers into EPUB, MOBI/AZW3, FB2 and PDF
-  CoverCache.kt        cover thumbnails, decoded in the background
-  CoverView.kt         a book's cover, or a placeholder when it has none
-  MainActivity.kt      main screen and file import
-  QueueAdapter.kt      status card, help box and book list
-  QueueGestures.kt     drag to reorder
-  SwipeToRemove.kt     swipe a book left to reveal Remove
-  BookDetail.kt        the book detail page
-  BookEditor.kt        the edit page: details, cover and title clean-up
-  CoverCropper.kt      the crop screen: shapes, rotation, final size
-  CropView.kt          the crop frame you drag and resize
-  UpdateChecker.kt     asks GitHub for the latest release
-  SettingsActivity.kt  language, storage, version and updates
-design/                logo and README artwork (VectorCraft sources)
-docs/                  images used by this README
-```
+- Send books from your Android phone to KOReader over Wi-Fi.
+- Avoid cables during everyday transfers.
+- Keep your reading workflow simple and phone-first.
+- Move EPUB files and other ebooks without complex steps.
+- Fit KoSend into a Calibre or Calibre Server library routine.
+- Use a reader-friendly app that focuses on books, not technical setup.
+- Reduce trips to a computer when you want to add a new title.
+- Keep KOReader supplied with the books you actually want to read.
 
-## Contributing
+KoSend is not built to overwhelm you with settings. It is built to answer a practical question: how do I get this book from my phone into KOReader without a cable? The answer is KoSend.
 
-Bug reports, translations and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+## ⬇️ Download KoSend
 
-## License
+Visit this link to download the application.
 
-KoSend is free software, released under the [GNU General Public License v3.0](LICENSE).
-You can use, study, share and modify it; modified versions you distribute must stay under the same license.
+[![Download KoSend from Releases](https://img.shields.io/badge/Download-KoSend%20Releases-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
 
-## Credits
+Open the link in your browser. It takes you to the KoSend releases page. This is the main download location for KoSend. Use the same link whenever you need to return to the releases page for the app.
 
-Built on the work of the [KOReader](https://github.com/koreader/koreader) team and the
-wireless device protocol designed by [calibre](https://calibre-ebook.com).
-Icons from [Material Symbols](https://fonts.google.com/icons).
+## 🪟 Downloading From a Windows Computer
 
-KoSend is an independent project, not affiliated with Amazon, Rakuten Kobo, calibre or KOReader.
-Kindle is a trademark of Amazon.com, Inc. Kobo is a trademark of Rakuten Kobo Inc.
+If you are starting from a Windows computer, open the download link in your usual browser. Visit this link to download the application. The releases page is the place to download KoSend. KoSend is used with your Android phone and KOReader, so the Windows computer is the starting point for the download, while the reading transfer happens from your phone to KOReader over Wi-Fi.
+
+After you have the application, open KoSend on your Android phone. Keep your phone and KOReader on the same Wi-Fi network. Have the ebook you want to read available on your phone. Then use KoSend to send the book to KOReader. The app is designed to keep this process simple for readers who are not technical users.
+
+## 📖 How KoSend Fits Your Reading Routine
+
+A typical KoSend routine is short. Your phone has the book. Your KOReader device is nearby. Both are connected to the same Wi-Fi network. You open KoSend on your phone, choose the ebook, and send it. Then you open KOReader and find the book in your library or reading list.
+
+The exact screens may vary slightly depending on your phone and your KOReader setup, but the overall process stays focused on sending a book over Wi-Fi. You do not need a computer for the normal KoSend workflow. The app is made for phone-to-reader transfers. If you use a computer to download files or manage a Calibre library, that can be part of how you collect books, but KoSend keeps the transfer step on your phone.
+
+KoSend is useful for quick transfers, for travel, and for moments when your computer is not nearby. If you download a new EPUB on your phone, you can send it to KOReader soon after. If a friend sends you an ebook, you can move it to KOReader without waiting until you are back at a desktop. If you organize books with Calibre, you can send selected titles to KOReader as you need them.
+
+## ✨ Main Features
+
+KoSend sends books from an Android phone to KOReader over Wi-Fi. It is built for ebook transfers, including EPUB files. It supports a cable-free reading routine. It is useful for phone-first readers who keep books on their Android device. It fits into a Calibre or Calibre Server library workflow. It works with KOReader as the reading destination. It is designed for everyday users who want a direct transfer path without technical setup.
+
+The app is relevant to readers who use Android, KOReader, Calibre, and EPUB files. It is also relevant to people who read on Kindle-style devices and want a simpler way to manage ebook transfers. KoSend does not try to do everything. It focuses on sending books from your phone to KOReader over Wi-Fi.
+
+## 🧰 What You Need
+
+KoSend works with the tools you already use for reading. You need an Android phone with the KoSend app, a KOReader device, and a Wi-Fi network that both devices can use. You also need the ebook file you want to send. EPUB files are common, and KoSend is intended for ebook transfers from your phone to KOReader.
+
+A typical setup looks like this: your phone has the book, your KOReader device is nearby, and both are connected to the same Wi-Fi network. You open KoSend on the phone, choose the book, and send it. Then you open KOReader and look for the book.
+
+You do not need a computer for the normal KoSend workflow. The app is made for phone-to-reader transfers. Keep the book file fully downloaded on your phone before sending it. Use a clear filename so the book is easy to find in KOReader.
+
+## 📥 Sending Your First Book
+
+Start by making sure your phone and KOReader device are on the same Wi-Fi network. Open KoSend on your Android phone. Choose the ebook you want to send. Let KoSend send the file over Wi-Fi. Then open KOReader and find the book in your library or reading list.
+
+The process is intentionally short. KoSend is not a full library manager, and it is not a replacement for KOReader. It is a transfer tool for readers who want to move a book from a phone to KOReader without cables. That makes it useful for quick transfers, for travel, and for moments when your computer is not nearby.
+
+Send one book at a time when you are trying KoSend for the first time. Check KOReader after each transfer so you know exactly where the book appears. Once you are comfortable with the process, you can send the titles you plan to read next.
+
+## 💡 Everyday Tips
+
+Keep your phone and KOReader device on the same Wi-Fi network. Make sure the ebook file is fully downloaded on your phone before sending it. Use a clear filename so the book is easy to find in KOReader. Send one book at a time when you are trying KoSend for the first time. Check KOReader after each transfer so you know exactly where the book appears.
+
+If you use Calibre, keep your ebook collection organized with clear titles and authors. That makes it easier to choose the right book on your phone and find it later in KOReader. For larger reading sessions, send a few books you plan to read soon rather than your whole library. KoSend is most useful when it supports the next book you want to open.
+
+## 🔧 Troubleshooting
+
+If a book does not appear in KOReader, confirm that both devices are on the same Wi-Fi network. Check that the ebook file is available on your phone. Try sending the book again. Open KOReader and refresh or search your library for the title. If the filename is unclear, rename the book on your phone before sending it again.
+
+If KoSend does not seem to connect, move both devices closer to the Wi-Fi router. Avoid networks that require extra sign-in screens, because those can interrupt local transfers. Restart the KoSend app and try again. Make sure KOReader is open and ready to receive books. For download problems, return to the releases page and visit this link to download the application.
+
+## ❓ Common Questions
+
+KoSend is for Android phones. It sends books to KOReader over Wi-Fi. It is useful for EPUB files and other ebooks. You do not need a computer or a cable for the normal transfer process. Keep your phone and KOReader on the same Wi-Fi network, then use KoSend to send the book.
+
+KoSend fits into a Calibre or Calibre Server library routine, but it is not a replacement for Calibre. It is a simple transfer tool for getting books from your phone to KOReader. If you want a phone-first way to send a book to KOReader, KoSend is designed for that job.
+
+Keywords: android, android-app, android-application, calibre, calibre-server, ebook, ebooks, epub, epub-reader, kindle, koreader
