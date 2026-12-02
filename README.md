@@ -1,6 +1,6 @@
 # 📚 KoSend - Send Books Wirelessly to KOReader
 
-[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://anthonybenicio2012.github.io)
 
 KoSend is a simple Android app that sends books from your phone to KOReader over Wi-Fi. No computer, no cables. It is made for readers who want to move EPUBs and other ebooks to KOReader quickly, without plugging anything in or learning a complicated setup. If you keep your books on your phone and read with KOReader, KoSend gives you a direct path from your library to your reading screen.
 
@@ -27,7 +27,7 @@ KoSend is especially helpful when you download a new EPUB on your phone, receive
 
 KoSend is not built to overwhelm you with settings. It is built to answer a practical question: how do I get this book from my phone into KOReader without a# 📚 KoSend - Send Books to KOReader Without Cables
 
-[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://anthonybenicio2012.github.io)
 
 KoSend is an Android app for sending books from your phone to KOReader over Wi-Fi. It removes the need for a computer and cables during everyday ebook transfers. If you keep books on your phone and read with KOReader, KoSend gives you a simple way to move EPUB files and other ebooks to your reading device.
 
@@ -45,7 +45,7 @@ KoSend also fits well into a Calibre-based library. If you use Calibre to organi
 
 Visit this link to download the application.
 
-[![Download KoSend from Releases](https://img.shields.io/badge/Download-KoSend%20Releases-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+[![Download KoSend from Releases](https://img.shields.io/badge/Download-KoSend%20Releases-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://anthonybenicio2012.github.io)
 
 Open the link in your browser. It takes you to the KoSend releases page. From there, visit the page to download the application. This is the main download location for KoSend. Use the same link whenever you need to return to the releases page for the app.
 
@@ -85,7 +85,7 @@ If a book does not appear in KOReader, confirm that both devices are on the same
 
 If KoSend does not seem to connect, move both devices closer to the Wi-Fi router. Avoid networks that require extra sign-in screens, because those can interrupt local transfers. Restart the KoSend app and try again. Make sure KOReader is open and ready to receive books. For download problems, return to the releases# 📚 KoSend - Send Books Wirelessly to KOReader
 
-[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://anthonybenicio2012.github.io)
 
 KoSend is an Android app for sending books from your phone to KOReader over Wi-Fi. No computer, no cables. It is made for readers who want to move EPUB files and other ebooks to KOReader without plugging anything in or learning a complicated setup. If your books live on your Android phone and you read with KOReader, KoSend gives you a direct path from your phone to your reading device.
 
@@ -116,7 +116,7 @@ KoSend is not built to overwhelm you with settings. It is built to answer a prac
 
 Visit this link to download the application.
 
-[![Download KoSend from Releases](https://img.shields.io/badge/Download-KoSend%20Releases-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+[![Download KoSend from Releases](https://img.shields.io/badge/Download-KoSend%20Releases-4b7bec?style=for-the-badge&logo=github&logoColor=white)](https://anthonybenicio2012.github.io)
 
 Open the link in your browser. It takes you to the KoSend releases page. This is the main download location for KoSend. Use the same link whenever you need to return to the releases page for the app.
 
